@@ -29,10 +29,10 @@ Python, Pandas, Matplotlib, Jupyter Notebook
 4. Check fiber optic price and service, it may be the reason they leave.
 
 ## Charts
-![Churn by contract](churn_by_contract.png)
-![Churn by internet service](churn_by_internet.png)
-![Churn by payment method](churn_by_payment.png)
-![Churn by tech support](churn_by_techsupport.png)
+![Churn by contract](visualizations/churn_by_contract.png)
+![Churn by internet service](visualizations/churn_by_internet.png)
+![Churn by payment method](visualizations/churn_by_payment.png)
+![Churn by tech support](visualizations/churn_by_techsupport.png)
 
 ## How to run
-Keep the CSV file in the same folder as `churn_analysis.ipynb` and run all cells.
+Keep the CSV file in the `data` folder and run all cells in `churn_analysis.ipynb`.
